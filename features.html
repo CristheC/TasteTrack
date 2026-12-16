@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="TasteTrack — platformă de descoperire gastronomică în România.">
+<title>Features | TasteTrack</title><link rel="stylesheet" href="css/style.css">
+</head><body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">T</span>TasteTrack</a>
+    <button class="menu-toggle" aria-label="Deschide meniul" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Navigare principală"><a class="" href="index.html">Home</a><a class="" href="about.html">About</a><a class="" href="problem.html">The Problem</a><a class="" href="solution.html">Our Solution</a><a class="active" href="features.html">Features</a><a class="" href="community.html">Community</a><a class="" href="business.html">Business</a><a class="" href="contact.html">Contact</a></nav>
+    <a class="nav-cta" href="features.html">Explorează platforma <span>↗</span></a>
+  </div>
+</header><main>
+<section class="page-hero"><div class="container"><p class="breadcrumb">Home / Features</p><p class="eyebrow">Instrumentele platformei</p><h1>Detaliile fac diferența.</h1><p class="lead">Funcționalități gândite pentru a transforma o simplă căutare într-o descoperire culinară informată.</p></div></section>
+<section class="section"><div class="container"><div class="feature-list">
+<article class="feature-item"><div class="feature-icon">⌖</div><h3>Restaurant discovery</h3><p class="body-copy">Caută restaurante după localitate, tip de bucătărie, interval de preț și preferințe personale.</p></article>
+<article class="feature-item"><div class="feature-icon">✳</div><h3>Dish profiles</h3><p class="body-copy">Consultă descrieri ale preparatelor, ingrediente, origine, tehnici de gătire și profil de gust.</p></article>
+<article class="feature-item"><div class="feature-icon">☆</div><h3>Community reviews</h3><p class="body-copy">Descoperă opinii și fotografii publicate de utilizatori, inclusiv evaluări pentru preparate individuale.</p></article>
+<article class="feature-item"><div class="feature-icon">✎</div><h3>Editorial guides</h3><p class="body-copy">Citește recomandări tematice și materiale realizate de colaboratori pasionați de gastronomie.</p></article>
+</div></div></section>
+
+<section class="section" id="restaurant-explorer"><div class="container">
+ <div class="section-head"><div><p class="kicker">TasteTrack explorer · demo</p><h2>Descoperă următorul loc preferat.</h2></div><p>Un preview interactiv al modului în care utilizatorii ar putea explora restaurante din România.</p></div>
+ <div class="explorer-panel">
+  <div class="explorer-controls">
+   <label class="explorer-field">Caută după nume sau oraș<input id="restaurant-search" type="search" placeholder="Ex. ramen, București..."></label>
+   <label class="explorer-field">Tip de bucătărie<select id="cuisine-filter"><option value="all">Toate bucătăriile</option><option value="Romanian">Românească</option><option value="Italian">Italiană</option><option value="Asian">Asiatică</option><option value="Mediterranean">Mediteraneană</option></select></label>
+   <button class="btn explorer-button" id="search-restaurants" type="button">Caută restaurante →</button>
+  </div>
+  <div class="explorer-meta"><span id="restaurant-count">4 locuri recomandate</span><span>Locuri de descoperit în România</span></div>
+  <div class="restaurant-results" id="restaurant-results">
+   <article class="restaurant-result" data-name="Hanul cu Bun Gust" data-city="București" data-cuisine="Romanian"><div class="result-photo"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80" alt="Preparat tradițional"></div><div class="result-copy"><div class="result-topline"><span>București · Românească</span><strong>4.8 ★</strong></div><h3>Hanul cu Bun Gust</h3><p>Bucătărie românească reinterpretată, cu preparate tradiționale și ingrediente de sezon.</p><small>Preț mediu:  ·  ·  ·  €€</small></div></article>
+   <article class="restaurant-result" data-name="Nori Ramen House" data-city="Cluj-Napoca" data-cuisine="Asian"><div class="result-photo"><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=700&q=80" alt="Bol de ramen"></div><div class="result-copy"><div class="result-topline"><span>Cluj-Napoca · Asiatică</span><strong>4.7 ★</strong></div><h3>Nori Ramen House</h3><p>Ramen, broth-uri gătite lent și preparate inspirate din bucătăria japoneză.</p><small>Preț mediu: €€</small></div></article>
+   <article class="restaurant-result" data-name="Casa della Pasta" data-city="Timișoara" data-cuisine="Italian"><div class="result-photo"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=80" alt="Paste italiene"></div><div class="result-copy"><div class="result-topline"><span>Timișoara · Italiană</span><strong>4.6 ★</strong></div><h3>Casa della Pasta</h3><p>Paste proaspete, sosuri clasice și o selecție restrânsă de specialități italiene.</p><small>Preț mediu: €€</small></div></article>
+   <article class="restaurant-result" data-name="Oliva Social Kitchen" data-city="Brașov" data-cuisine="Mediterranean"><div class="result-photo"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=700&q=80" alt="Preparat mediteranean"></div><div class="result-copy"><div class="result-topline"><span>Brașov · Mediteraneană</span><strong>4.9 ★</strong></div><h3>Oliva Social Kitchen</h3><p>Farfurii de împărțit, legume proaspete și influențe din zona mediteraneană.</p><small>Preț mediu: €€€</small></div></article>
+  </div><p class="explorer-empty" id="explorer-empty" hidden>Nu am găsit rezultate pentru această căutare. Încearcă alt oraș sau alt tip de bucătărie.</p>
+  
+ </div>
+</div></section>
+
+<section class="section section-tint"><div class="container">
+ <div class="section-head"><div><p class="kicker">Restaurant spotlight</p><h2>Un loc de pus pe listă.</h2></div><p>Un exemplu de profil care pune restaurantul, atmosfera și informațiile utile în același loc.</p></div>
+ <article class="spotlight-card">
+  <div class="spotlight-photo"><img src="images/la-ghermanesti.jpg" alt="Terasa restaurantului La Ghermănești"></div>
+  <div class="spotlight-info">
+   <div class="spotlight-top"><span class="spotlight-tag">Ghermănești · România</span><span class="spotlight-rating">4,4 <span>★★★★★</span> <small>(409)</small></span></div>
+   <h3>La Ghermănești</h3>
+   <p class="spotlight-address">Șoseaua Ghermănești nr. 48A, Ghermănești</p>
+   <p>O terasă relaxată, cu spațiu generos în aer liber și o atmosferă potrivită pentru o masă fără grabă. Un profil TasteTrack adună într-un singur loc detaliile pe care vrei să le verifici înainte să pleci.</p>
+   <div class="spotlight-facts"><span>Restaurant</span><span>40–60 lei / persoană</span><span>Servire la masă</span></div>
+   <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=La+Ghermanesti+Soseaua+Ghermanesti+48A" target="_blank" rel="noopener">Vezi locația <span>↗</span></a>
+  </div>
+ </article>
+ <div class="insight-strip">
+  <div><p class="kicker">Ce poți descoperi</p><h3>Mai mult context. Alegeri mai bune.</h3></div>
+  <div class="insight-bars" aria-label="Exemplu de categorii de informații din TasteTrack">
+   <div><span>Atmosferă</span><i><b style="width:88%"></b></i></div>
+   <div><span>Meniu</span><i><b style="width:74%"></b></i></div>
+   <div><span>Recenzii</span><i><b style="width:92%"></b></i></div>
+  </div>
+ </div>
+</div></section>
+</main>
+<footer class="site-footer">
+ <div class="container">
+  <div class="footer-top">
+   <div class="footer-brand">
+    <a class="brand" href="index.html"><span class="brand-mark" style="border-color:#e8ece6">T</span>TasteTrack</a>
+    <p>Descoperă locuri noi, înțelege preparatele și împărtășește experiențele care merită povestite.</p>
+   </div>
+   <div class="footer-links">
+    <div class="footer-col"><strong>Explorează</strong><a href="solution.html">Soluția noastră</a><a href="features.html">Funcționalități</a><a href="community.html">Comunitate</a></div>
+    <div class="footer-col"><strong>Companie</strong><a href="about.html">Despre noi</a><a href="business.html">Model de business</a><a href="contact.html">Contact</a></div>
+   </div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 TasteTrack. All rights reserved.</span><span>Discover beyond the menu.</span></div>
+ </div>
+</footer><script src="js/script.js"></script></body></html>
